@@ -1,0 +1,27 @@
+.guide-container { background: #f8f9fa; min-height: 100vh; }
+.guide-hero {
+  height: 320px; background-size: cover; background-position: center; position: relative;
+}
+.guide-overlay {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.35), rgba(0,0,0,0.6));
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px;
+}
+.guide-content {
+  padding: 40px;
+  max-width: 1000px;
+  margin: 20px auto; /* increased top margin so header won't overlap */
+}
+.guide-card {
+  background: rgb(255, 235, 235);
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.guide-card h3 { margin-bottom: 10px; color: #1b4332; }
+.guide-card p { margin: 0; line-height: 1.6; font-size: 16px; }

@@ -1,0 +1,87 @@
+.signup-container {
+  height: 100vh;
+
+  /* HD FARM BACKGROUND — FIXED */
+  background-image: url("https://images.pexels.com/photos/158827/farmer-field-agriculture-asian-158827.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Signup Card */
+.signup-card {
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(14px);
+  padding: 45px 35px;
+  width: 360px;
+  border-radius: 18px;
+  color: white;
+  box-shadow: 0 0 28px rgba(0, 255, 200, 0.35);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Title + Subtitle */
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.signup-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Button fixed */
+.signup-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #00e6a7, #00c5ff);
+  border: none;
+  padding: 13px;
+  border-radius: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(90deg, #00d499, #00b7f0);
+}
+
+.switch-text {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.9;
+}
