@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/farmguide_project.github.io/static/css/main.97d56104.css",
-    "main.js": "/farmguide_project.github.io/static/js/main.7550731f.js",
-    "index.html": "/farmguide_project.github.io/index.html",
-    "main.97d56104.css.map": "/farmguide_project.github.io/static/css/main.97d56104.css.map",
-    "main.7550731f.js.map": "/farmguide_project.github.io/static/js/main.7550731f.js.map"
+    "main.css": "/farmguide_project/static/css/main.97d56104.css",
+    "main.js": "/farmguide_project/static/js/main.7550731f.js",
+    "index.html": "/farmguide_project/index.html",
+    "main.97d56104.css.map": "/farmguide_project/static/css/main.97d56104.css.map",
+    "main.7550731f.js.map": "/farmguide_project/static/js/main.7550731f.js.map"
   },
   "entrypoints": [
     "static/css/main.97d56104.css",
