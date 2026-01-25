@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/farmguide_project/static/css/main.97d56104.css",
-    "main.js": "/farmguide_project/static/js/main.7550731f.js",
+    "main.css": "/farmguide_project/static/css/main.bc0fcdc3.css",
+    "main.js": "/farmguide_project/static/js/main.09aeb8b1.js",
     "index.html": "/farmguide_project/index.html",
-    "main.97d56104.css.map": "/farmguide_project/static/css/main.97d56104.css.map",
-    "main.7550731f.js.map": "/farmguide_project/static/js/main.7550731f.js.map"
+    "main.bc0fcdc3.css.map": "/farmguide_project/static/css/main.bc0fcdc3.css.map",
+    "main.09aeb8b1.js.map": "/farmguide_project/static/js/main.09aeb8b1.js.map"
   },
   "entrypoints": [
-    "static/css/main.97d56104.css",
-    "static/js/main.7550731f.js"
+    "static/css/main.bc0fcdc3.css",
+    "static/js/main.09aeb8b1.js"
   ]
 }
