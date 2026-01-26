@@ -1,8 +1,8 @@
 {
-  "homepage": "https://Mansha-palanikumar.github.io/farmguide_project",
   "name": "farmguide_final",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://mansha-palanikumar.github.io/farmguide_project",
   "dependencies": {
     "react": "^18.0.0",
     "react-dom": "^18.0.0",

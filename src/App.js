@@ -1,23 +1,29 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import React from "react";
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 
-import Home from "./pages/Home";
 import Login from "./Login/Login";
 import Signup from "./Signup/Signup";
+import Home from "./pages/Home";
+import RiceGuide from "./pages/RiceGuide";
 
 function App() {
   return (
-    <BrowserRouter basename="/farmguide_project">
+    <HashRouter>
       <Routes>
+        {/* Default */}
+        <Route path="/" element={<Navigate to="/login" />} />
 
-        {/* DEFAULT: open Login page */}
-        <Route path="/" element={<Navigate to="/login" replace />} />
-
+        {/* Auth */}
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
+
+        {/* Home */}
         <Route path="/home" element={<Home />} />
 
+        {/* Guides */}
+        <Route path="/guide/rice" element={<RiceGuide />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 

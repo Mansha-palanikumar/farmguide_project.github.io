@@ -1,7 +1,5 @@
 .signup-container {
   height: 100vh;
-
-  /* HD FARM BACKGROUND — FIXED */
   background-image: url("https://images.pexels.com/photos/158827/farmer-field-agriculture-asian-158827.jpeg");
   background-size: cover;
   background-position: center;
@@ -13,75 +11,126 @@
   padding: 20px;
 }
 
-/* Signup Card */
+/* ===== SIGNUP CARD ===== */
 .signup-card {
-  background: rgba(0, 0, 0, 0.55);
-  backdrop-filter: blur(14px);
-  padding: 45px 35px;
-  width: 360px;
-  border-radius: 18px;
-  color: white;
-  box-shadow: 0 0 28px rgba(0, 255, 200, 0.35);
+  background: linear-gradient(
+    160deg,
+    rgba(15, 35, 25, 0.88),
+    rgba(5, 20, 15, 0.85)
+  );
+  backdrop-filter: blur(18px);
+  padding: 56px 46px;
+  width: 440px;
+  border-radius: 24px;
+  color: #f2fffb;
+
+  box-shadow:
+    0 0 0 1px rgba(120, 255, 200, 0.25),
+    0 20px 55px rgba(0, 120, 80, 0.45),
+    inset 0 0 25px rgba(120, 255, 200, 0.08);
+
   text-align: center;
   animation: fadeIn 0.8s ease;
 }
 
-/* Fade animation */
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(25px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Title + Subtitle */
+/* ===== TITLE ===== */
 .title {
-  font-size: 28px;
-  font-weight: bold;
-  margin-bottom: 6px;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #eafff6;
 }
 
-.subtitle {
-  font-size: 14px;
-  opacity: 0.85;
-  margin-bottom: 30px;
-}
-
-/* Inputs */
+/* ===== INPUTS ===== */
 .signup-card input {
   width: 100%;
-  padding: 12px;
-  margin: 10px 0;
-  border-radius: 12px;
-  border: none;
-  outline: none;
-  font-size: 14px;
+  height: 52px;
+  padding: 14px 16px;
+  margin: 14px 0;
+  border-radius: 14px;
+  border: 1px solid rgba(140, 255, 200, 0.35);
+  background: rgba(0, 0, 0, 0.35);
+  color: #eafff6;
+  font-size: 16px;
+  transition: 0.25s;
 }
 
-/* Button fixed */
+.signup-card input:focus {
+  border-color: #7cffc9;
+  box-shadow: 0 0 14px rgba(124, 255, 201, 0.55);
+}
+
+/* ===== BUTTON ===== */
 .signup-btn {
   width: 100%;
-  background: linear-gradient(90deg, #00e6a7, #00c5ff);
+  height: 54px;
+  margin-top: 16px;
+  border-radius: 16px;
   border: none;
-  padding: 13px;
-  border-radius: 12px;
-  margin-top: 10px;
-  font-size: 16px;
-  font-weight: bold;
+
+  background: linear-gradient(
+    135deg,
+    #7cffc9,
+    #4dbb8a
+  );
+
+  color: #052015;
+  font-size: 18px;
+  font-weight: 700;
   cursor: pointer;
-  transition: 0.3s;
+
+  box-shadow:
+    0 8px 30px rgba(124, 255, 201, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+
+  transition: 0.3s ease;
 }
 
 .signup-btn:hover {
-  background: linear-gradient(90deg, #00d499, #00b7f0);
+  transform: translateY(-2px);
 }
 
+/* ===== SWITCH TEXT ===== */
 .switch-text {
   margin-top: 20px;
   font-size: 14px;
-  opacity: 0.9;
+  opacity: 0.85;
+}
+
+.switch-text a {
+  color: #7cffc9;
+  font-weight: 600;
+}
+/* ===== AUTH ICON (LOGIN + SIGNUP) ===== */
+.auth-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  /* glass + shine */
+  background: linear-gradient(
+    135deg,
+    rgba(0, 255, 225, 0.25),
+    rgba(0, 180, 160, 0.15)
+  );
+
+  box-shadow:
+    0 0 0 1px rgba(0, 255, 225, 0.35),
+    0 0 25px rgba(0, 255, 225, 0.45),
+    inset 0 0 18px rgba(0, 255, 225, 0.25);
+}
+
+/* Icon itself */
+.auth-icon i,
+.auth-icon svg {
+  font-size: 30px;
+  color: #00ffe1;
+
+  filter: drop-shadow(0 0 6px rgba(0, 255, 225, 0.6));
 }

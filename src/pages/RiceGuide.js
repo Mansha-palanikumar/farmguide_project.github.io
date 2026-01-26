@@ -10,12 +10,12 @@ export default function RiceGuide() {
         className="guide-hero"
         style={{
           backgroundImage:
-            "url('https://images.pexels.com/photos/6129010/pexels-photo-6129010.jpeg?auto=compress&cs=tinysrgb&dpr=3&h=750&w=1260')",
+            "url('https://img.freepik.com/premium-photo/concept-growing-crops-using-ai-farming-system-uses-artificial-intelligence-optimize-work_1006821-4087.jpg?w=2000')",
         }}
       >
         <div className="guide-overlay">
-          <h1>Rice Farming Guide</h1>
-          <p>Complete step-by-step modern cultivation guide</p>
+          <h1><center>Rice Farming Guide</center></h1>
+          <p><center>Complete step-by-step modern cultivation guide</center></p>
         </div>
       </div>
 
@@ -26,7 +26,7 @@ export default function RiceGuide() {
           Rice is one of the most widely consumed staple foods. Proper soil,
           irrigation, and fertilizer decisions directly impact yield.
         </p>
-
+        
         <div className="guide-card">
           <h3>1. Soil Requirements</h3>
           <p>
