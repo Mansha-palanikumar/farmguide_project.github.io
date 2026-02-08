@@ -9,7 +9,7 @@ It provides an interactive UI for guiding users through agricultural information
 
 ## 📌 Features
 
-- 🏠 Home page with clean UI
+-  Home page with clean UI
 -  Rice cultivation guide page
 -  Login & Signup pages (frontend only)
 -  Page navigation using React Router
